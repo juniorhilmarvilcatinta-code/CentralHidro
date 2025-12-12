@@ -1,0 +1,364 @@
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                                                                              ║
+║         INSTRUCCIONES RÁPIDAS - SISTEMA v5.0 FINAL                           ║
+║         Sistema de Centrales Hidroeléctricas                                 ║
+║                                                                              ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+
+═══════════════════════════════════════════════════════════════════════════════
+                    🚀 INICIO RÁPIDO (3 PASOS)
+═══════════════════════════════════════════════════════════════════════════════
+
+1. INSTALAR DEPENDENCIAS (solo primera vez):
+   ─────────────────────────────────────────
+   pip install -r requirements.txt
+
+2. EJECUTAR EL SISTEMA:
+   ────────────────────
+   python main.py
+
+3. EXPLORAR:
+   ─────────
+   • Leer mensaje de bienvenida
+   • Presionar F1 para ayuda
+   • Pasar mouse sobre campos para ver tooltips
+   • Seguir el flujo de trabajo
+
+
+═══════════════════════════════════════════════════════════════════════════════
+                    ⌨️ ATAJOS DE TECLADO ESENCIALES
+═══════════════════════════════════════════════════════════════════════════════
+
+F1          → Ayuda rápida (¡ÚSALO PRIMERO!)
+F5          → Actualizar datos del dashboard
+F11         → Pantalla completa
+Escape      → Salir de pantalla completa
+
+Ctrl+S      → Guardar proyecto
+Ctrl+O      → Abrir proyecto
+Ctrl+N      → Nuevo proyecto
+Ctrl+E      → Exportar resultados
+Ctrl+Q      → Salir de la aplicación
+
+
+═══════════════════════════════════════════════════════════════════════════════
+                    💡 TOOLTIPS - INFORMACIÓN INSTANTÁNEA
+═══════════════════════════════════════════════════════════════════════════════
+
+¿Qué es un campo? ¿Qué valor poner?
+
+SOLUCIÓN: Pasa el mouse sobre cualquier campo y espera 500ms
+
+Aparecerá un tooltip con:
+✓ Descripción del parámetro
+✓ Unidades de medida
+✓ Rangos típicos
+✓ Recomendaciones
+
+¡30+ tooltips disponibles en toda la aplicación!
+
+
+═══════════════════════════════════════════════════════════════════════════════
+                    📚 AYUDA CONTEXTUAL - GUÍAS DETALLADAS
+═══════════════════════════════════════════════════════════════════════════════
+
+¿Cómo usar una pestaña? ¿Qué significan los resultados?
+
+SOLUCIÓN: Presiona F1 en cualquier momento
+
+Obtendrás:
+✓ Descripción de la pestaña actual
+✓ Guía paso a paso
+✓ Interpretación de resultados
+✓ Recomendaciones específicas
+✓ Ejemplos de uso
+
+¡10 guías completas disponibles!
+
+
+═══════════════════════════════════════════════════════════════════════════════
+                    🔄 FLUJO DE TRABAJO RECOMENDADO
+═══════════════════════════════════════════════════════════════════════════════
+
+Sigue este orden para mejores resultados:
+
+1. 🏠 Dashboard
+   └─ Ver estado inicial
+
+2. 📊 Curva de Caudales
+   └─ Ingresar datos hidrológicos
+   └─ Generar curva de duración
+   └─ Seleccionar caudal de diseño
+
+3. 💧 Cálculos Hidráulicos
+   └─ Ingresar salto bruto
+   └─ Configurar tubería
+   └─ Calcular potencias
+
+4. ⚙️ Selección de Turbina
+   └─ Ver recomendación automática
+   └─ Explorar base de datos
+   └─ Seleccionar modelo
+
+5. 🔢 Múltiples Unidades (opcional)
+   └─ Comparar configuraciones
+   └─ Analizar disponibilidad
+
+6. 🔧 Optimización ⭐
+   └─ Optimizar diámetro
+   └─ Optimizar configuración completa
+   └─ Ver recomendaciones
+
+7. 📅 Producción Mensual ⭐
+   └─ Calcular producción mes a mes
+   └─ Analizar estacionalidad
+   └─ Calcular ingresos
+
+8. 🏗️ Componentes
+   └─ Diseñar obras civiles
+   └─ Ver esquema
+
+9. 📉 Análisis de Sensibilidad
+   └─ Analizar riesgos
+   └─ Monte Carlo
+
+10. 📈 Resultados y Reportes
+    └─ Revisar resumen
+    └─ Exportar PDF/Excel (Ctrl+E)
+    └─ Guardar proyecto (Ctrl+S)
+
+
+═══════════════════════════════════════════════════════════════════════════════
+                    ⚡ FUNCIONES MÁS IMPORTANTES
+═══════════════════════════════════════════════════════════════════════════════
+
+1. OPTIMIZACIÓN AUTOMÁTICA (Pestaña 6):
+   ────────────────────────────────────
+   
+   🔧 Optimizar Diámetro:
+   • Encuentra diámetro óptimo de tubería
+   • Maximiza VAN del proyecto
+   • Muestra gráficas de análisis
+   
+   ⚙️ Optimizar Configuración Completa:
+   • Prueba 1, 2, 3, 4 unidades
+   • Optimiza diámetro para cada caso
+   • Recomienda mejor configuración
+   
+   💰 Calcular Precio Mínimo:
+   • Precio mínimo para TIR objetivo
+   • Útil para negociaciones
+   
+   💡 Obtener Recomendaciones:
+   • Analiza configuración actual
+   • Sugiere mejoras específicas
+
+2. PRODUCCIÓN MENSUAL (Pestaña 7):
+   ────────────────────────────────
+   
+   📅 Calcular Producción:
+   • Producción mes a mes
+   • Eficiencia variable
+   • Energía anual total
+   
+   📊 Análisis Estacionalidad:
+   • Identifica temporadas
+   • Coeficiente de variación
+   • Caracterización del río
+   
+   💵 Calcular Ingresos:
+   • Ingresos mensuales
+   • Ingreso anual total
+
+3. BASE DE DATOS DE TURBINAS (Pestaña 4):
+   ───────────────────────────────────────
+   
+   🔍 Buscar Turbinas Compatibles:
+   • 13 modelos de 5 fabricantes
+   • Especificaciones técnicas
+   • Precios actualizados
+   
+   📊 Comparar Fabricantes:
+   • Andritz, Voith, GE, Alstom, Toshiba
+   • Comparación de características
+   • Análisis de costos
+
+4. EXPORTACIÓN (Pestaña 10):
+   ─────────────────────────
+   
+   📄 Exportar PDF:
+   • Reporte profesional completo
+   • Gráficas y tablas
+   • Listo para presentación
+   
+   📊 Exportar Excel:
+   • Datos en hojas de cálculo
+   • Tablas editables
+   • Análisis adicional
+
+
+═══════════════════════════════════════════════════════════════════════════════
+                    🎯 CONSEJOS PRÁCTICOS
+═══════════════════════════════════════════════════════════════════════════════
+
+1. SIEMPRE USA TOOLTIPS:
+   • Pasa el mouse sobre campos antes de llenar
+   • Lee la información contextual
+   • Verifica rangos típicos
+
+2. PRESIONA F1 FRECUENTEMENTE:
+   • Al entrar a una pestaña nueva
+   • Si no entiendes algo
+   • Para ver ejemplos
+
+3. GUARDA FRECUENTEMENTE:
+   • Usa Ctrl+S cada vez que completes una pestaña
+   • Evita perder trabajo
+
+4. USA LA OPTIMIZACIÓN:
+   • No adivines el diámetro óptimo
+   • Deja que el sistema lo calcule
+   • Ahorra tiempo y mejora resultados
+
+5. REVISA EL DASHBOARD:
+   • Vuelve al Dashboard después de cada pestaña
+   • Verifica que los datos se actualizaron
+   • Revisa alertas y advertencias
+
+6. EXPORTA AL FINAL:
+   • Completa todas las pestañas primero
+   • Revisa el resumen en Resultados
+   • Exporta PDF para presentaciones
+
+
+═══════════════════════════════════════════════════════════════════════════════
+                    ❓ PREGUNTAS FRECUENTES
+═══════════════════════════════════════════════════════════════════════════════
+
+P: ¿Qué hago primero?
+R: Ejecuta python main.py, lee el mensaje de bienvenida, presiona F1
+
+P: ¿Cómo sé qué valor poner en un campo?
+R: Pasa el mouse sobre el campo, aparecerá un tooltip con información
+
+P: ¿En qué orden debo llenar las pestañas?
+R: Sigue el flujo de trabajo recomendado (arriba)
+
+P: ¿Cómo optimizo mi proyecto?
+R: Ve a la pestaña "Optimización" y usa las 4 funciones disponibles
+
+P: ¿Cómo exporto los resultados?
+R: Ve a "Resultados y Reportes", selecciona PDF o Excel, presiona Exportar
+
+P: ¿Cómo guardo mi proyecto?
+R: Presiona Ctrl+S o usa el menú Archivo → Guardar
+
+P: ¿Dónde está la ayuda?
+R: Presiona F1 en cualquier momento para ayuda contextual
+
+P: ¿Qué significan los colores?
+R: Verde = Bueno, Amarillo = Advertencia, Rojo = Error/Problema
+
+P: ¿Puedo usar el sistema sin internet?
+R: Sí, funciona 100% offline después de instalar
+
+P: ¿Es gratis?
+R: Sí, completamente gratis y código abierto
+
+
+═══════════════════════════════════════════════════════════════════════════════
+                    🆘 SOLUCIÓN DE PROBLEMAS
+═══════════════════════════════════════════════════════════════════════════════
+
+PROBLEMA: No aparecen los tooltips
+SOLUCIÓN: Espera 500ms con el mouse sobre el campo
+
+PROBLEMA: La ayuda no se abre con F1
+SOLUCIÓN: Asegúrate de que la ventana principal esté activa
+
+PROBLEMA: Los cálculos dan error
+SOLUCIÓN: Verifica que todos los campos tengan valores válidos
+
+PROBLEMA: No puedo exportar PDF
+SOLUCIÓN: Verifica que matplotlib esté instalado
+
+PROBLEMA: La ventana no se maximiza
+SOLUCIÓN: Presiona F11 para pantalla completa
+
+PROBLEMA: Los datos no se guardan
+SOLUCIÓN: Usa Ctrl+S o el menú Archivo → Guardar
+
+
+═══════════════════════════════════════════════════════════════════════════════
+                    📖 DOCUMENTACIÓN ADICIONAL
+═══════════════════════════════════════════════════════════════════════════════
+
+Para más información, consulta:
+
+INICIO:
+• LEEME_PRIMERO.txt
+• INICIO_RAPIDO.md
+
+MANUALES:
+• MANUAL_USUARIO.md
+• GUIA_NUEVAS_FUNCIONES.txt
+• FORMULAS_TECNICAS.md
+
+MEJORAS:
+• MEJORAS_INTERFAZ_V5.md
+• SISTEMA_COMPLETO_V5_FINAL.txt
+
+TÉCNICO:
+• ESTRUCTURA_PROYECTO.md
+• README.md
+
+
+═══════════════════════════════════════════════════════════════════════════════
+                    ✅ CHECKLIST DE INICIO
+═══════════════════════════════════════════════════════════════════════════════
+
+Antes de empezar tu primer proyecto:
+
+□ Instalé las dependencias (pip install -r requirements.txt)
+□ Ejecuté el sistema (python main.py)
+□ Leí el mensaje de bienvenida
+□ Presioné F1 para ver la ayuda rápida
+□ Probé pasar el mouse sobre campos (tooltips)
+□ Revisé el flujo de trabajo recomendado
+□ Entiendo los atajos de teclado básicos (F1, F5, F11, Ctrl+S)
+□ Sé cómo guardar mi proyecto (Ctrl+S)
+□ Sé cómo exportar resultados (Ctrl+E)
+
+¡Ahora estás listo para crear tu primer proyecto! 🚀
+
+
+═══════════════════════════════════════════════════════════════════════════════
+                    🎉 ¡DISFRUTA EL SISTEMA!
+═══════════════════════════════════════════════════════════════════════════════
+
+Tienes en tus manos un sistema profesional de nivel comercial para diseño
+de centrales hidroeléctricas.
+
+CARACTERÍSTICAS:
+✅ 10 pestañas funcionales
+✅ Optimización automática
+✅ Base de datos de turbinas reales
+✅ 30+ tooltips informativos
+✅ 10 guías de ayuda contextual
+✅ 9 atajos de teclado
+✅ Tema visual profesional
+✅ Exportación PDF/Excel
+✅ Completamente en español
+✅ GRATUITO
+
+¡Éxito en tus proyectos! ⚡
+
+═══════════════════════════════════════════════════════════════════════════════
+
+                    Versión: 5.0 FINAL
+                    Fecha: Diciembre 2025
+                    
+                    Desarrollado con ❤️ para ingenieros
+
+═══════════════════════════════════════════════════════════════════════════════

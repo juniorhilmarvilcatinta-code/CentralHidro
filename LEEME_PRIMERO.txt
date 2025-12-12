@@ -1,0 +1,201 @@
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                                                                              ║
+║                    ¡BIENVENIDO AL SISTEMA DE DISEÑO DE                       ║
+║                      CENTRALES HIDROELÉCTRICAS!                              ║
+║                                                                              ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+
+═══════════════════════════════════════════════════════════════════════════════
+                          🚀 INICIO RÁPIDO EN 3 PASOS
+═══════════════════════════════════════════════════════════════════════════════
+
+   PASO 1: INSTALAR
+   ─────────────────
+   Doble clic en:  INSTALAR.bat
+   
+   Esto instalará todas las librerías necesarias automáticamente.
+
+
+   PASO 2: EJECUTAR
+   ─────────────────
+   Doble clic en:  EJECUTAR.bat
+   
+   Se abrirá la aplicación con interfaz gráfica.
+
+
+   PASO 3: USAR
+   ────────────
+   Sigue estos pasos en la aplicación:
+
+   1. Ve a "📊 Curva de Caudales"
+      → Clic en "Cargar Datos de Ejemplo"
+      → Clic en "Calcular"
+      → Anota el caudal de diseño
+
+   2. Ve a "💧 Cálculos Hidráulicos"
+      → Ingresa los datos de tu central
+      → Clic en "Calcular"
+      → Anota la potencia y salto neto
+
+   3. Ve a "⚙️ Selección de Turbina"
+      → Ingresa salto neto y caudal
+      → Clic en "Seleccionar Turbina"
+      → Ve qué turbina te recomienda
+
+   4. Ve a "🏗️ Componentes"
+      → Define las características
+      → Clic en "Generar Esquema Completo"
+
+   5. Ve a "📈 Resultados y Reportes"
+      → Clic en "Generar Resumen"
+      → Clic en "Generar Gráficas"
+      → Revisa el análisis económico
+
+
+═══════════════════════════════════════════════════════════════════════════════
+                          📚 DOCUMENTACIÓN DISPONIBLE
+═══════════════════════════════════════════════════════════════════════════════
+
+   📄 RESUMEN_SISTEMA.txt       → Resumen completo de todo el sistema
+   📄 INICIO_RAPIDO.md          → Guía de inicio detallada
+   📄 MANUAL_USUARIO.md         → Manual completo de usuario
+   📄 FORMULAS_TECNICAS.md      → Todas las fórmulas implementadas
+   📄 README.md                 → Información general del proyecto
+   📄 ESTRUCTURA_PROYECTO.md    → Para desarrolladores
+
+
+═══════════════════════════════════════════════════════════════════════════════
+                          ✨ CARACTERÍSTICAS PRINCIPALES
+═══════════════════════════════════════════════════════════════════════════════
+
+   ✓ Análisis completo de caudales con curvas de duración
+   ✓ Cálculos hidráulicos (saltos, pérdidas, potencia)
+   ✓ Selección automática de turbinas (Pelton, Francis, Kaplan, etc.)
+   ✓ Dimensionamiento de componentes
+   ✓ Esquemas visuales de la central
+   ✓ Análisis económico (VAN, TIR, Payback)
+   ✓ Gráficas profesionales
+   ✓ Interfaz intuitiva en español
+   
+   🆕 NUEVAS FUNCIONALIDADES (Estilo RETScreen):
+   ✓ Guardar y cargar proyectos completos
+   ✓ Análisis de sensibilidad avanzado (7 tipos)
+   ✓ Diagrama de Tornado
+   ✓ Simulación Monte Carlo (1000 iteraciones)
+   ✓ Análisis de escenarios (Optimista/Base/Pesimista)
+   ✓ Exportación profesional a PDF
+   ✓ Exportación a Excel con formato
+   ✓ Cálculo de CO₂ evitado
+
+
+═══════════════════════════════════════════════════════════════════════════════
+                          💡 EJEMPLO INCLUIDO
+═══════════════════════════════════════════════════════════════════════════════
+
+   El sistema incluye datos de ejemplo de una central real:
+
+   • Salto: 90 m
+   • Caudal de diseño: 33.96 m³/s
+   • Potencia estimada: ~7 MW
+   • Turbina recomendada: Francis
+
+   Usa el botón "Cargar Datos de Ejemplo" para verlo en acción.
+
+
+═══════════════════════════════════════════════════════════════════════════════
+                          ⚠️ REQUISITOS
+═══════════════════════════════════════════════════════════════════════════════
+
+   • Python 3.8 o superior (descargar de python.org)
+   • Windows 7 o superior
+   • 2 GB RAM mínimo
+   • 100 MB espacio en disco
+
+
+═══════════════════════════════════════════════════════════════════════════════
+                          ❓ PROBLEMAS COMUNES
+═══════════════════════════════════════════════════════════════════════════════
+
+   PROBLEMA: "Python no se reconoce como comando"
+   SOLUCIÓN: Instalar Python desde python.org
+             Durante instalación, marcar "Add Python to PATH"
+
+   PROBLEMA: Error al instalar dependencias
+   SOLUCIÓN: Abrir terminal como administrador
+             Ejecutar: python -m pip install --upgrade pip
+             Ejecutar: pip install -r requirements.txt
+
+   PROBLEMA: No se ven las gráficas
+   SOLUCIÓN: Reiniciar la aplicación
+             Verificar que matplotlib esté instalado
+
+
+═══════════════════════════════════════════════════════════════════════════════
+                          🎯 ¿QUÉ PUEDES HACER?
+═══════════════════════════════════════════════════════════════════════════════
+
+   Con este sistema puedes:
+
+   ✓ Diseñar centrales hidroeléctricas desde cero
+   ✓ Analizar la viabilidad de proyectos
+   ✓ Seleccionar el tipo de turbina adecuado
+   ✓ Calcular potencia y energía generada
+   ✓ Dimensionar componentes principales
+   ✓ Realizar análisis económico
+   ✓ Generar reportes técnicos
+   ✓ Aprender sobre hidroelectricidad
+
+
+═══════════════════════════════════════════════════════════════════════════════
+                          📞 AYUDA ADICIONAL
+═══════════════════════════════════════════════════════════════════════════════
+
+   Si necesitas más ayuda:
+
+   1. Lee RESUMEN_SISTEMA.txt para una visión completa
+   2. Consulta MANUAL_USUARIO.md para instrucciones detalladas
+   3. Revisa FORMULAS_TECNICAS.md para entender los cálculos
+   4. Usa los datos de ejemplo para familiarizarte
+
+
+═══════════════════════════════════════════════════════════════════════════════
+                          🎓 PARA ESTUDIANTES
+═══════════════════════════════════════════════════════════════════════════════
+
+   Este sistema es ideal para:
+
+   • Proyectos de tesis
+   • Trabajos de curso
+   • Aprendizaje de hidroelectricidad
+   • Práctica de diseño de centrales
+   • Validación de cálculos manuales
+
+
+═══════════════════════════════════════════════════════════════════════════════
+                          👨‍💼 PARA PROFESIONALES
+═══════════════════════════════════════════════════════════════════════════════
+
+   Este sistema es útil para:
+
+   • Estudios de prefactibilidad
+   • Diseño preliminar
+   • Comparación de alternativas
+   • Análisis rápido de viabilidad
+   • Presentaciones a clientes
+
+
+═══════════════════════════════════════════════════════════════════════════════
+
+                    ¡COMIENZA AHORA!
+
+              Doble clic en INSTALAR.bat para empezar
+
+═══════════════════════════════════════════════════════════════════════════════
+
+                          Versión: 1.0
+                          Fecha: Diciembre 2025
+                          
+                    Desarrollado con ❤️ para ingenieros
+
+═══════════════════════════════════════════════════════════════════════════════

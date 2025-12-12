@@ -1,0 +1,351 @@
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                                                                              ║
+║              GUÍA DE NUEVAS FUNCIONALIDADES - VERSIÓN 2.0                    ║
+║                        (Estilo RETScreen)                                    ║
+║                                                                              ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+
+═══════════════════════════════════════════════════════════════════════════════
+                    🆕 ¿QUÉ HAY DE NUEVO EN ESTA VERSIÓN?
+═══════════════════════════════════════════════════════════════════════════════
+
+El sistema ahora incluye funcionalidades profesionales similares a RETScreen:
+
+✅ Gestión completa de proyectos (guardar/cargar)
+✅ Análisis de sensibilidad avanzado
+✅ Simulación Monte Carlo
+✅ Exportación profesional a PDF y Excel
+✅ Menú de aplicación completo
+✅ Cálculo de CO₂ evitado
+
+
+═══════════════════════════════════════════════════════════════════════════════
+                    📁 FUNCIÓN 1: GESTIÓN DE PROYECTOS
+═══════════════════════════════════════════════════════════════════════════════
+
+CREAR NUEVO PROYECTO:
+─────────────────────
+1. Menú → Archivo → Nuevo Proyecto
+2. Ingresar:
+   • Nombre del proyecto
+   • Ubicación
+   • Responsable
+3. Clic en "Crear"
+
+GUARDAR PROYECTO:
+─────────────────
+1. Menú → Archivo → Guardar Proyecto
+2. Elegir ubicación y nombre
+3. Se guarda en formato .json
+
+ABRIR PROYECTO:
+───────────────
+1. Menú → Archivo → Abrir Proyecto
+2. Seleccionar archivo .json
+3. Todos los datos se cargan automáticamente
+
+EXPORTAR RESUMEN:
+─────────────────
+1. Menú → Archivo → Exportar Resumen
+2. Se genera archivo .txt con resumen completo
+
+
+═══════════════════════════════════════════════════════════════════════════════
+                    📊 FUNCIÓN 2: ANÁLISIS DE SENSIBILIDAD
+═══════════════════════════════════════════════════════════════════════════════
+
+UBICACIÓN: Pestaña "📉 Análisis de Sensibilidad"
+
+TIPOS DE ANÁLISIS DISPONIBLES:
+───────────────────────────────
+
+1. SENSIBILIDAD DE CAUDAL
+   • Evalúa impacto de variaciones en el caudal (±30%)
+   • Muestra gráfica de potencia vs variación
+   • Útil para evaluar riesgo hidrológico
+
+2. SENSIBILIDAD DE SALTO
+   • Evalúa impacto de variaciones en el salto neto (±20%)
+   • Considera incertidumbre en topografía
+   • Muestra impacto en potencia
+
+3. SENSIBILIDAD DE PRECIO
+   • Evalúa impacto del precio de energía (±40%)
+   • Crítico para análisis económico
+   • Muestra impacto en ingresos
+
+4. SENSIBILIDAD DE INVERSIÓN
+   • Evalúa impacto de sobrecostos (±30%)
+   • Considera riesgo de construcción
+   • Muestra impacto en VAN
+
+5. ANÁLISIS TORNADO ⭐
+   • Identifica parámetros más críticos
+   • Muestra impacto de todos los parámetros
+   • Ordena por importancia
+   • Gráfica tipo tornado horizontal
+
+6. ANÁLISIS DE ESCENARIOS ⭐
+   • Evalúa 3 escenarios:
+     - Pesimista (condiciones desfavorables)
+     - Base (condiciones esperadas)
+     - Optimista (condiciones favorables)
+   • Muestra VAN en cada escenario
+   • Evalúa robustez del proyecto
+
+7. SIMULACIÓN MONTE CARLO ⭐⭐⭐
+   • 1000 simulaciones con variaciones aleatorias
+   • Distribución probabilística del VAN
+   • Probabilidad de éxito del proyecto
+   • Percentiles y rangos de confianza
+   • Análisis de riesgo completo
+
+CÓMO USAR:
+──────────
+1. Ir a pestaña "Análisis de Sensibilidad"
+2. Ingresar parámetros base:
+   - Caudal (m³/s)
+   - Salto neto (m)
+   - Eficiencias
+   - Inversión (USD)
+   - Precio energía (USD/kWh)
+3. Seleccionar tipo de análisis
+4. Clic en "Ejecutar Análisis"
+5. Ver gráficas y resultados
+
+
+═══════════════════════════════════════════════════════════════════════════════
+                    📄 FUNCIÓN 3: EXPORTACIÓN PROFESIONAL
+═══════════════════════════════════════════════════════════════════════════════
+
+EXPORTAR A PDF:
+───────────────
+1. Ir a pestaña "Resultados y Reportes"
+2. Clic en "Exportar PDF"
+3. Elegir ubicación
+4. Se genera PDF profesional con:
+   • Información general
+   • Parámetros hidráulicos
+   • Turbina seleccionada
+   • Análisis económico
+   • Producción y emisiones
+   • Tablas formateadas con colores
+
+EXPORTAR A EXCEL:
+─────────────────
+1. Ir a pestaña "Resultados y Reportes"
+2. Clic en "Exportar Excel"
+3. Elegir ubicación
+4. Se genera Excel con múltiples hojas:
+   • Info General
+   • Hidráulica
+   • Económico
+   • Caudales
+   • Formato profesional con colores
+
+NOTA: Requiere instalar:
+pip install reportlab openpyxl
+
+
+═══════════════════════════════════════════════════════════════════════════════
+                    🌍 FUNCIÓN 4: CÁLCULO DE CO₂ EVITADO
+═══════════════════════════════════════════════════════════════════════════════
+
+El sistema ahora calcula automáticamente las emisiones de CO₂ evitadas
+al generar energía limpia en lugar de combustibles fósiles.
+
+CÁLCULO:
+────────
+CO₂ evitado = Energía anual (MWh) × Factor de emisión (0.5 ton/MWh)
+
+DÓNDE VER:
+──────────
+• Pestaña "Resultados y Reportes"
+• Sección "Producción y Emisiones"
+• En reportes PDF y Excel exportados
+
+EJEMPLO:
+────────
+Central de 7 MW con factor planta 70%:
+• Energía anual: 42,840 MWh/año
+• CO₂ evitado: 21,420 toneladas/año
+• Equivalente a: ~4,600 autos fuera de circulación
+
+
+═══════════════════════════════════════════════════════════════════════════════
+                    💡 CASOS DE USO PRÁCTICOS
+═══════════════════════════════════════════════════════════════════════════════
+
+CASO 1: ESTUDIO DE PREFACTIBILIDAD
+───────────────────────────────────
+1. Crear nuevo proyecto
+2. Ingresar datos básicos en cada pestaña
+3. Ejecutar Análisis de Escenarios
+4. Si VAN > 0 en escenario base → Continuar
+5. Exportar PDF para presentación
+
+CASO 2: ANÁLISIS DE RIESGO
+───────────────────────────
+1. Abrir proyecto existente
+2. Ir a Análisis de Sensibilidad
+3. Ejecutar Simulación Monte Carlo
+4. Si probabilidad > 70% → Proyecto viable
+5. Identificar parámetros críticos con Tornado
+
+CASO 3: COMPARACIÓN DE ALTERNATIVAS
+────────────────────────────────────
+1. Crear proyecto "Alternativa A"
+2. Guardar como "alternativa_a.json"
+3. Modificar parámetros
+4. Guardar como "alternativa_b.json"
+5. Comparar resultados de ambos
+
+CASO 4: PRESENTACIÓN A INVERSIONISTAS
+──────────────────────────────────────
+1. Completar todos los cálculos
+2. Ejecutar análisis de sensibilidad
+3. Exportar PDF profesional
+4. Exportar Excel con datos detallados
+5. Presentar con gráficas del sistema
+
+
+═══════════════════════════════════════════════════════════════════════════════
+                    📊 INTERPRETACIÓN DE RESULTADOS
+═══════════════════════════════════════════════════════════════════════════════
+
+ANÁLISIS TORNADO:
+─────────────────
+• Parámetros arriba = Mayor impacto
+• Requieren estimación más precisa
+• Priorizar monitoreo y control
+
+ANÁLISIS DE ESCENARIOS:
+───────────────────────
+• VAN > 0 en todos → Proyecto robusto
+• VAN < 0 en pesimista → Evaluar riesgos
+• Diferencia grande → Alta incertidumbre
+
+SIMULACIÓN MONTE CARLO:
+───────────────────────
+• Probabilidad > 80% → Muy viable
+• Probabilidad 60-80% → Viable con riesgo moderado
+• Probabilidad < 60% → Alto riesgo
+• Usar percentil 10% para decisiones conservadoras
+
+
+═══════════════════════════════════════════════════════════════════════════════
+                    ⚙️ CONFIGURACIÓN AVANZADA
+═══════════════════════════════════════════════════════════════════════════════
+
+CAMBIAR FACTOR DE EMISIÓN CO₂:
+───────────────────────────────
+Editar: core/proyecto_manager.py
+Línea: factor_emision = 0.5
+Cambiar según mix energético de tu país
+
+CAMBIAR RANGOS DE SENSIBILIDAD:
+────────────────────────────────
+Editar: core/analisis_sensibilidad.py
+Modificar parámetros rango=(-X, X)
+
+PERSONALIZAR COLORES PDF:
+─────────────────────────
+Editar: core/exportador.py
+Cambiar colors.HexColor('#XXXXXX')
+
+
+═══════════════════════════════════════════════════════════════════════════════
+                    🔧 SOLUCIÓN DE PROBLEMAS
+═══════════════════════════════════════════════════════════════════════════════
+
+PROBLEMA: No se puede exportar PDF
+SOLUCIÓN: pip install reportlab
+
+PROBLEMA: No se puede exportar Excel
+SOLUCIÓN: pip install openpyxl
+
+PROBLEMA: Error al guardar proyecto
+SOLUCIÓN: Verificar permisos de escritura en carpeta
+
+PROBLEMA: Análisis Monte Carlo muy lento
+SOLUCIÓN: Normal, toma 5-10 segundos (1000 simulaciones)
+
+PROBLEMA: No aparece nueva pestaña de Sensibilidad
+SOLUCIÓN: Reinstalar: pip install -r requirements.txt
+
+
+═══════════════════════════════════════════════════════════════════════════════
+                    📚 DOCUMENTACIÓN ADICIONAL
+═══════════════════════════════════════════════════════════════════════════════
+
+MEJORAS_RETSCREEN.md      → Detalles técnicos de mejoras
+MANUAL_USUARIO.md         → Manual completo
+FORMULAS_TECNICAS.md      → Todas las fórmulas
+ESTRUCTURA_PROYECTO.md    → Arquitectura del código
+
+
+═══════════════════════════════════════════════════════════════════════════════
+                    🎯 FLUJO DE TRABAJO RECOMENDADO
+═══════════════════════════════════════════════════════════════════════════════
+
+1. INICIO
+   └─ Crear Nuevo Proyecto
+
+2. DATOS BÁSICOS
+   ├─ Curva de Caudales
+   ├─ Cálculos Hidráulicos
+   ├─ Selección de Turbina
+   └─ Componentes
+
+3. ANÁLISIS
+   ├─ Análisis de Sensibilidad
+   │  ├─ Tornado (identificar críticos)
+   │  ├─ Escenarios (evaluar robustez)
+   │  └─ Monte Carlo (cuantificar riesgo)
+   └─ Resultados y Reportes
+
+4. DOCUMENTACIÓN
+   ├─ Guardar Proyecto
+   ├─ Exportar PDF
+   └─ Exportar Excel
+
+5. PRESENTACIÓN
+   └─ Usar reportes generados
+
+
+═══════════════════════════════════════════════════════════════════════════════
+                    ✨ CONSEJOS PROFESIONALES
+═══════════════════════════════════════════════════════════════════════════════
+
+1. Siempre ejecutar Análisis Tornado primero
+   → Identifica qué parámetros requieren mayor precisión
+
+2. Usar Monte Carlo para proyectos con alta incertidumbre
+   → Cuantifica el riesgo de manera probabilística
+
+3. Guardar múltiples versiones del proyecto
+   → proyecto_v1.json, proyecto_v2.json, etc.
+
+4. Exportar PDF para presentaciones
+   → Excel para análisis detallado
+
+5. Documentar supuestos en nombre del proyecto
+   → "Central_RioVerde_Q10m3s_H85m.json"
+
+
+═══════════════════════════════════════════════════════════════════════════════
+
+                    ¡SISTEMA LISTO PARA USO PROFESIONAL!
+
+              Ahora tienes una herramienta comparable a RETScreen
+                  para diseño de centrales hidroeléctricas
+
+═══════════════════════════════════════════════════════════════════════════════
+
+                          Versión: 2.0
+                          Fecha: Diciembre 2025
+                          
+                    Desarrollado para ingenieros profesionales
+
+═══════════════════════════════════════════════════════════════════════════════

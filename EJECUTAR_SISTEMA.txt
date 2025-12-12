@@ -1,0 +1,390 @@
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                                                                              ║
+║              CÓMO EJECUTAR EL SISTEMA v5.0 FINAL                             ║
+║              Sistema de Centrales Hidroeléctricas                            ║
+║                                                                              ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+
+═══════════════════════════════════════════════════════════════════════════════
+                    🚀 EJECUCIÓN RÁPIDA (3 PASOS)
+═══════════════════════════════════════════════════════════════════════════════
+
+PASO 1: INSTALAR DEPENDENCIAS (solo primera vez)
+─────────────────────────────────────────────────
+
+Abrir terminal/CMD en la carpeta del proyecto y ejecutar:
+
+    pip install -r requirements.txt
+
+Esto instalará:
+• tkinter (incluido con Python)
+• matplotlib
+• numpy
+• pandas
+• reportlab
+• Pillow
+
+
+PASO 2: EJECUTAR EL SISTEMA
+────────────────────────────
+
+En la misma terminal, ejecutar:
+
+    python main.py
+
+O hacer doble clic en:
+
+    EJECUTAR.bat (Windows)
+
+
+PASO 3: EXPLORAR
+────────────────
+
+1. Leer el mensaje de bienvenida
+2. Presionar F1 para ver ayuda rápida
+3. Pasar el mouse sobre campos para ver tooltips
+4. Seguir el flujo de trabajo recomendado
+
+
+═══════════════════════════════════════════════════════════════════════════════
+                    💻 COMANDOS DETALLADOS
+═══════════════════════════════════════════════════════════════════════════════
+
+WINDOWS:
+────────
+
+1. Abrir CMD o PowerShell
+2. Navegar a la carpeta del proyecto:
+   cd C:\ruta\a\tu\proyecto
+
+3. Instalar dependencias (primera vez):
+   pip install -r requirements.txt
+
+4. Ejecutar:
+   python main.py
+
+   O doble clic en: EJECUTAR.bat
+
+
+LINUX/MAC:
+──────────
+
+1. Abrir Terminal
+2. Navegar a la carpeta del proyecto:
+   cd /ruta/a/tu/proyecto
+
+3. Instalar dependencias (primera vez):
+   pip3 install -r requirements.txt
+
+4. Ejecutar:
+   python3 main.py
+
+
+═══════════════════════════════════════════════════════════════════════════════
+                    🔧 SOLUCIÓN DE PROBLEMAS
+═══════════════════════════════════════════════════════════════════════════════
+
+PROBLEMA 1: "python no se reconoce como comando"
+─────────────────────────────────────────────────
+
+SOLUCIÓN:
+• Instalar Python desde python.org
+• Durante instalación, marcar "Add Python to PATH"
+• Reiniciar terminal después de instalar
+
+
+PROBLEMA 2: "No module named 'tkinter'"
+────────────────────────────────────────
+
+SOLUCIÓN Windows:
+• tkinter viene con Python, reinstalar Python
+
+SOLUCIÓN Linux:
+• sudo apt-get install python3-tk
+
+SOLUCIÓN Mac:
+• tkinter viene con Python, reinstalar Python
+
+
+PROBLEMA 3: "No module named 'matplotlib'"
+───────────────────────────────────────────
+
+SOLUCIÓN:
+• pip install matplotlib
+• O ejecutar: pip install -r requirements.txt
+
+
+PROBLEMA 4: Error al importar módulos del proyecto
+───────────────────────────────────────────────────
+
+SOLUCIÓN:
+• Verificar que estás en la carpeta correcta
+• Verificar que existen las carpetas: gui/, core/
+• Verificar que existen los archivos __init__.py
+
+
+PROBLEMA 5: La ventana no se maximiza
+──────────────────────────────────────
+
+SOLUCIÓN:
+• Presionar F11 para pantalla completa
+• O maximizar manualmente la ventana
+
+
+PROBLEMA 6: Los tooltips no aparecen
+─────────────────────────────────────
+
+SOLUCIÓN:
+• Esperar 500ms con el mouse sobre el campo
+• Verificar que el archivo gui/tooltips.py existe
+
+
+PROBLEMA 7: La ayuda (F1) no funciona
+──────────────────────────────────────
+
+SOLUCIÓN:
+• Verificar que la ventana principal está activa
+• Verificar que el archivo gui/ayuda_contextual.py existe
+
+
+═══════════════════════════════════════════════════════════════════════════════
+                    ✅ VERIFICACIÓN DE INSTALACIÓN
+═══════════════════════════════════════════════════════════════════════════════
+
+Para verificar que todo está instalado correctamente:
+
+1. Abrir terminal/CMD
+2. Ejecutar:
+
+   python --version
+
+   Debe mostrar: Python 3.7 o superior
+
+3. Ejecutar:
+
+   python -c "import tkinter; import matplotlib; import numpy; import pandas; print('OK')"
+
+   Debe mostrar: OK
+
+4. Si todo está OK, ejecutar:
+
+   python main.py
+
+
+═══════════════════════════════════════════════════════════════════════════════
+                    📁 ESTRUCTURA DE ARCHIVOS REQUERIDA
+═══════════════════════════════════════════════════════════════════════════════
+
+Verificar que existen estos archivos y carpetas:
+
+proyecto/
+├── main.py                          ✅ Archivo principal
+├── requirements.txt                 ✅ Dependencias
+├── gui/
+│   ├── __init__.py
+│   ├── main_window.py
+│   ├── tooltips.py                  ⭐ NUEVO
+│   ├── ayuda_contextual.py          ⭐ NUEVO
+│   ├── temas.py                     ⭐ NUEVO
+│   └── tabs/
+│       ├── __init__.py
+│       ├── dashboard_tab.py
+│       ├── caudal_tab.py
+│       ├── hidraulica_tab.py
+│       ├── turbina_tab.py
+│       ├── unidades_tab.py
+│       ├── optimizacion_tab.py
+│       ├── produccion_tab.py
+│       ├── componentes_tab.py
+│       ├── sensibilidad_tab.py
+│       └── resultados_tab.py
+└── core/
+    ├── __init__.py
+    ├── datos_compartidos.py
+    ├── caudal_calculator.py
+    ├── hidraulica_calculator.py
+    ├── turbina_selector.py
+    ├── turbinas_reales.py
+    ├── optimizador.py
+    ├── produccion_mensual.py
+    ├── multiples_unidades.py
+    ├── validador.py
+    ├── exportador.py
+    ├── analisis_sensibilidad.py
+    └── proyecto_manager.py
+
+
+═══════════════════════════════════════════════════════════════════════════════
+                    🎯 PRIMERA EJECUCIÓN - QUÉ ESPERAR
+═══════════════════════════════════════════════════════════════════════════════
+
+Al ejecutar python main.py:
+
+1. Se abrirá una ventana maximizada
+2. Aparecerá un mensaje de bienvenida después de 500ms
+3. El mensaje mostrará:
+   • Características del sistema
+   • Atajos de teclado útiles
+   • Opción de ver ayuda rápida
+4. Clic en "Sí" para ver ayuda rápida
+5. Explorar el sistema:
+   • Dashboard con estado inicial
+   • 10 pestañas funcionales
+   • Tooltips al pasar el mouse
+   • Ayuda con F1
+
+
+═══════════════════════════════════════════════════════════════════════════════
+                    ⌨️ ATAJOS DE TECLADO DISPONIBLES
+═══════════════════════════════════════════════════════════════════════════════
+
+F1          → Ayuda rápida general
+F5          → Actualizar datos del dashboard
+F11         → Alternar pantalla completa
+Escape      → Salir de pantalla completa
+
+Ctrl+S      → Guardar proyecto
+Ctrl+O      → Abrir proyecto
+Ctrl+N      → Nuevo proyecto
+Ctrl+E      → Exportar resultados
+Ctrl+Q      → Salir de la aplicación
+
+
+═══════════════════════════════════════════════════════════════════════════════
+                    📚 DOCUMENTACIÓN RECOMENDADA
+═══════════════════════════════════════════════════════════════════════════════
+
+Después de ejecutar el sistema, leer:
+
+1. INSTRUCCIONES_RAPIDAS_V5.txt
+   • Guía rápida de uso
+   • Atajos y tooltips
+   • Flujo de trabajo
+   • FAQ
+
+2. RESUMEN_EJECUTIVO_V5.md
+   • Visión general
+   • Características
+   • Comparación con software comercial
+
+3. MANUAL_USUARIO.md
+   • Manual completo
+   • Todas las funciones
+   • Ejemplos detallados
+
+
+═══════════════════════════════════════════════════════════════════════════════
+                    🎓 FLUJO DE TRABAJO RECOMENDADO
+═══════════════════════════════════════════════════════════════════════════════
+
+Para tu primer proyecto:
+
+1. 🏠 Dashboard → Ver estado inicial
+2. 📊 Caudales → Ingresar datos hidrológicos
+3. 💧 Hidráulica → Calcular saltos y potencias
+4. ⚙️ Turbina → Seleccionar tipo y modelo
+5. 🔧 Optimización → Optimizar configuración
+6. 📅 Producción → Analizar producción mensual
+7. 📉 Sensibilidad → Analizar riesgos
+8. 📈 Resultados → Exportar reportes
+
+Tiempo estimado: 1-2 horas para proyecto completo
+
+
+═══════════════════════════════════════════════════════════════════════════════
+                    💡 CONSEJOS PARA PRIMERA EJECUCIÓN
+═══════════════════════════════════════════════════════════════════════════════
+
+1. LEE EL MENSAJE DE BIENVENIDA
+   • Contiene información importante
+   • Muestra atajos útiles
+
+2. USA F1 FRECUENTEMENTE
+   • Presiona F1 en cada pestaña
+   • Lee la ayuda contextual
+   • Aprende cómo usar cada función
+
+3. EXPLORA LOS TOOLTIPS
+   • Pasa el mouse sobre campos
+   • Lee la información que aparece
+   • Aprende rangos y unidades
+
+4. PRUEBA LOS ATAJOS
+   • F11 para pantalla completa
+   • F5 para actualizar
+   • Ctrl+S para guardar
+
+5. SIGUE EL FLUJO DE TRABAJO
+   • No saltes pestañas
+   • Completa en orden
+   • Revisa el Dashboard frecuentemente
+
+6. GUARDA FRECUENTEMENTE
+   • Usa Ctrl+S
+   • Evita perder trabajo
+
+7. EXPORTA AL FINAL
+   • Completa todas las pestañas
+   • Revisa resultados
+   • Exporta PDF/Excel
+
+
+═══════════════════════════════════════════════════════════════════════════════
+                    ✅ CHECKLIST DE EJECUCIÓN
+═══════════════════════════════════════════════════════════════════════════════
+
+Antes de empezar:
+
+□ Python 3.7+ instalado
+□ Dependencias instaladas (pip install -r requirements.txt)
+□ Todos los archivos del proyecto presentes
+□ Terminal/CMD abierto en carpeta correcta
+
+Al ejecutar:
+
+□ Ventana se abre correctamente
+□ Mensaje de bienvenida aparece
+□ Puedo navegar entre pestañas
+□ Tooltips funcionan (pasar mouse)
+□ Ayuda funciona (presionar F1)
+□ Atajos de teclado funcionan
+
+Si todo está ✅, ¡estás listo para usar el sistema!
+
+
+═══════════════════════════════════════════════════════════════════════════════
+                    🆘 SOPORTE
+═══════════════════════════════════════════════════════════════════════════════
+
+Si tienes problemas:
+
+1. Revisa la sección "Solución de Problemas" arriba
+2. Lee INSTRUCCIONES_RAPIDAS_V5.txt (sección FAQ)
+3. Verifica que todos los archivos estén presentes
+4. Verifica que las dependencias estén instaladas
+5. Presiona F1 dentro de la aplicación para ayuda
+
+
+═══════════════════════════════════════════════════════════════════════════════
+                    🎉 ¡LISTO PARA EMPEZAR!
+═══════════════════════════════════════════════════════════════════════════════
+
+Si seguiste todos los pasos, tu sistema está listo para usar.
+
+COMANDO PARA EJECUTAR:
+
+    python main.py
+
+¡Disfruta del Sistema de Centrales Hidroeléctricas v5.0! ⚡
+
+
+═══════════════════════════════════════════════════════════════════════════════
+
+                    Versión: 5.0 FINAL
+                    Fecha: Diciembre 2025
+                    Estado: ✅ LISTO PARA USAR
+                    
+                    Desarrollado con ❤️ para ingenieros
+
+═══════════════════════════════════════════════════════════════════════════════
